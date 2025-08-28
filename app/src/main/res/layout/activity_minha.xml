@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginTop="150dp"
+    android:padding="30dp">
+
+
+
+    <EditText
+        android:id="@+id/edtPrimeiro"
+        android:layout_width="match_parent"
+        android:layout_height="66dp"
+        android:hint="@string/informe_primeiro"
+        android:inputType="numberDecimal"
+        android:text=""
+        android:textAlignment="center" />
+
+    <EditText
+        android:id="@+id/edtSegundo"
+        android:layout_width="match_parent"
+        android:layout_height="69dp"
+        android:hint="@string/informe_o_segundo_valor"
+        android:inputType="numberDecimal"
+        android:text=""
+        android:textAlignment="center" />
+
+    <Button
+        android:id="@+id/btnConsultar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/consultar_resultado" />
+
+    <Button
+        android:id="@+id/btnIniciar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/iniciar_calculo" />
+
+</LinearLayout>

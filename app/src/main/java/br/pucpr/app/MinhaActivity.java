@@ -1,0 +1,54 @@
+package br.pucpr.app;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.Toast;
+
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+
+
+import java.util.concurrent.atomic.AtomicBoolean;
+
+public class MinhaActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_minha);
+
+        Button btnIniciar = findViewById(R.id.btnIniciar);
+
+        EditText edtPrimeiro = findViewById(R.id.edtPrimeiro);
+        EditText edtSegundo = findViewById(R.id.edtSegundo);
+
+        btnIniciar.setOnClickListener(v -> {
+            double primeiro = Double.parseDouble(edtPrimeiro.getText().toString());
+            double segundo = Double.parseDouble(edtSegundo.getText().toString());
+
+
+
+            Intent intent = new Intent(this, MeuService.class);
+            startService(intent);
+
+            intent.putExtra("primeiro", primeiro);
+            intent.putExtra("segundo", segundo);
+
+        });
+
+//        btnConsultar.setOnClickListener(v -> {
+//            Intent intent = new Intent(this, SegundaActivity.class);
+//            startActivity(intent);
+//            if(clicou.get()){
+//
+//            }else{
+//                Toast.makeText(this, "Você precisa iniciar o cálculo primeiro", Toast.LENGTH_LONG).show();
+//            }
+//
+//        });
+
+    }
+}

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">app</string>
+    <string name="consultar_resultado">Consultar Resultado</string>
+    <string name="iniciar_calculo">Iniciar Cálculo</string>
+    <string name="informe_o_segundo_valor">Informe o segundo valor</string>
+    <string name="informe_primeiro">Informe o primeiro valor</string>
+    <string name="resultado_aparecer_aqui">Resultado aparecerá aqui</string>
+</resources>
